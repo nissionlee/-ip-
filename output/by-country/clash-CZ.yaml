@@ -18,7 +18,7 @@ proxies:
   ws-opts:
     path: /vless-ws
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 153.76.190.31
+  server: leviko-nl0341.shopingggg.ir
   port: 2083
   udp: true
   type: vless
