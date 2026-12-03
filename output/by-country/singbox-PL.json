@@ -4,42 +4,45 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe",
-      "server": "45.194.66.177",
-      "server_port": 443,
-      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "31tawwo0.virtual-network.lol",
-        "insecure": false
-      }
+      "server": "217.30.10.44",
+      "server_port": 9052,
+      "method": "aes-256-cfb",
+      "password": "jt2ekBNc9HuVtm2a"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe",
+      "server": "217.30.10.44",
+      "server_port": 9071,
+      "method": "aes-256-cfb",
+      "password": "mENfxTFQpRKKh4As"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe",
-      "server": "153.56.229.123",
+      "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe",
+      "server": "leviko-pl4280.shopingggg.ir",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "0d0f87t.pl9.h1clayd.click",
+        "server_name": "lesson1.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU",
-          "short_id": "9735c9b8cc6b0277"
+          "public_key": "AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s",
+          "short_id": "d14566fcec627162"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 04 - xiaohe",
       "server": "177.202.76.30",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -60,28 +63,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04 - xiaohe",
-      "server": "201.58.178.207",
+      "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe",
+      "server": "45.194.66.177",
       "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lesson2.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo",
-          "short_id": "fd417540c0fab072"
-        }
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 06 - xiaohe",
       "server": "201.58.178.197",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -91,7 +86,7 @@
         "server_name": "lesson4.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -102,28 +97,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 06 - xiaohe",
-      "server": "201.58.178.236",
+      "tag": "🇵🇱 波兰 (Poland) 07 - xiaohe",
+      "server": "82.118.22.161",
       "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lesson1.schoolpizorbz.xyz",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s",
-          "short_id": "d14566fcec627162"
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 08 - xiaohe",
       "server": "144.31.171.12",
       "server_port": 443,
       "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
@@ -142,27 +137,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 08 - xiaohe",
-      "server": "196.196.148.247",
+      "tag": "🇵🇱 波兰 (Poland) 09 - xiaohe",
+      "server": "leviko-pl1122.shopingggg.ir",
       "server_port": 443,
-      "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6bab49t.pl4.h1clayd.click",
+        "server_name": "lesson15.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
-          "short_id": "3fa7061ba75a8305"
+          "public_key": "Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg",
+          "short_id": "4e1a1a1c3d18869e"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 09 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 10 - xiaohe",
       "server": "lesson3.schoolpizorbz.xyz",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -178,27 +174,6 @@
           "enabled": true,
           "public_key": "U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M",
           "short_id": "fda0df7561508080"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 10 - xiaohe",
-      "server": "lesson15.schoolpizorbz.xyz",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson15.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg",
-          "short_id": "4e1a1a1c3d18869e"
         }
       }
     },
