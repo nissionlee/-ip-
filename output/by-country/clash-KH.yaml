@@ -45,19 +45,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe
-  server: 185.178.208.140
-  port: 443
-  udp: true
-  type: vless
-  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
-  tls: true
-  servername: cubeland.top
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/client/session/connect
-- name: 🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe
   server: 164.37.216.17
   port: 1270
   udp: true
@@ -78,7 +65,6 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe
   - 🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe
   - 🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -89,6 +75,5 @@ proxy-groups:
   - 🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe
   - 🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe
   - 🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe
 rules:
 - MATCH,PROXIES

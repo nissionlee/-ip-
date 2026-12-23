@@ -62,31 +62,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-      "server": "185.178.208.140",
-      "server_port": 443,
-      "uuid": "f9817ce9-0df4-4440-b58f-62349e0a2b6c",
-      "tls": {
-        "enabled": true,
-        "server_name": "cubeland.top",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/client/session/connect"
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
+      "tag": "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
       "server": "164.37.216.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -106,8 +83,7 @@
         "🇰🇭 柬埔寨 (Cambodia) 02 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe"
+        "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe"
       ]
     },
     {
@@ -118,8 +94,7 @@
         "🇰🇭 柬埔寨 (Cambodia) 02 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 03 - xiaohe",
         "🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe"
+        "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
