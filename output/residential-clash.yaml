@@ -28,19 +28,14 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
-- name: 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
-  server: 157.173.16.220
-  port: 443
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
   udp: true
-  type: vless
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  servername: rheinmode.rtxownerez.com
-  client-fingerprint: firefox
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 - name: 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
@@ -55,7 +50,7 @@ proxy-groups:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
@@ -64,7 +59,7 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本 (Japan) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
