@@ -48,6 +48,8 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
   server: 3.10.88.113
   port: 443
